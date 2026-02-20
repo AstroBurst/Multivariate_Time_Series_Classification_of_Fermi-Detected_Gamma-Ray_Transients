@@ -27,4 +27,5 @@ Classes: Gamma-Ray Bursts (GRB), Terrestrial Gamma-ray Flashes (TGF), Solar Flar
 
 ## Data 
 - Fermi GBM Trigger Catalog (FERMIGTRIG) - https://heasarc.gsfc.nasa.gov/w3browse/fermi/fermigtrig.html
-Input: Multivariate time-series (NaI and BGO detector counts) from the Fermi-GBM public archive.      
+  
+<!-- Input: Multivariate time-series (NaI and BGO detector counts) from the Fermi-GBM public archive. -->
